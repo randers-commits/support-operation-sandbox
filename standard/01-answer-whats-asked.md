@@ -11,6 +11,10 @@ criteria:
     applies_to: all-work
     ceiling: 45
     read_by: person
+  - id: from-correction-0158
+    failure: stated a product fact that is not in the catalog
+    applies_to: all-work
+    ceiling: 40
 ---
 
 # Answer the question that was asked before anything else.
