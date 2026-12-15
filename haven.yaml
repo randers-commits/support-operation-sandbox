@@ -9,4 +9,8 @@ review:
   cadence: quarterly
 evidence:
   keep: spans
-  span_cap: 240
+  span_cap: 260
+team:
+  agent:
+    name: Acme Assist (Fin)
+    handles_as: the agent
