@@ -1,12 +1,16 @@
 # The operation, as configuration. Nothing secret belongs in this file.
 # Changing it is a proposal like any other change to the record.
 operation:
-  name: Acme Support (sandbox)
+  name: Acme Support
 helpdesk:
   kind: zendesk
-  window_days: 90
+  window_days: 180
 review:
   cadence: quarterly
 evidence:
   keep: spans
-  span_cap: 240
+  span_cap: 260
+team:
+  agent:
+    name: Acme Assist (Fin)
+    handles_as: the agent
