@@ -10,3 +10,6 @@ review:
 evidence:
   keep: spans
   span_cap: 260
+team:
+  randers-commits:
+    name: Randy M.
