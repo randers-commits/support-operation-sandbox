@@ -12,4 +12,4 @@ criteria:
     ceiling: 35
 ---
 
-# Use what the customer already told you. Never ask twice.
+# Use what the customer already told you; never ask for it twice.
