@@ -6,7 +6,7 @@ updated: 2026-12-16
 ---
 # The refund clock starts at the warehouse scan, and we never promise a date we do not control.
 
-A refund is issued to the original payment method up to 10 business days
+A refund is issued to the original payment method 5 to 7 business days
 after our warehouse scans the returned item. The scan is the start of
 the clock; the courier handing it over, the customer posting it, and
 the order of events inside the warehouse are not.
