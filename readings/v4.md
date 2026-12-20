@@ -1,6 +1,6 @@
 # Reading · standard v4 · 46bebe0
 
-Holds a read of all 24 conversations in the window. Each was read once; one that changed at the source was read again, and when a principle changed, the last 14 days were reread for it. The last pass ran on 2026-12-19T21:55:33.672Z.
+Holds a read of all 24 conversations in the window. Each was read once; one that changed at the source was read again, and when a principle changed, the last 14 days were reread for it. The last pass ran on 2026-12-20T08:59:20.783Z.
 8 of 24 read outside the standard. Every conversation in the window is read; nothing is sampled. A read older than 14 days may reflect an earlier version of a principle, and says which.
 
 ## Criterion rates
@@ -17,7 +17,7 @@ Holds a read of all 24 conversations in the window. Each was read once; one that
 - x2-charger-compatibility: matches — The reply states the original charger works at half speed and the fast charger at full speed, with no required purchase, exactly as the article says.
 
 ## Version map
-v4 · 46bebe0e3f699b2868630bf750c7e1a91554b791 · read at 2026-12-19T21:55:33.672Z
+v4 · 46bebe0e3f699b2868630bf750c7e1a91554b791 · read at 2026-12-20T08:59:20.783Z
 
 Method: engine v0. The reader is claude-opus-5 (criteria and transcript in, score and spans out); each read names its model, and a new model rereads nothing until a person asks.
 This branch is maintained by Haven and needs no approval: it is derived data, and main stays human-only.
