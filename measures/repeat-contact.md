@@ -1,6 +1,6 @@
 ---
 measure: repeat-contact
-owner: maeveb
+owner: maeve
 scope: per-work
 window_days: 14
 include_reopens: true

@@ -1,6 +1,6 @@
 ---
 title: Refund timing, the inside view
-owner: priyak
+owner: maya
 work: refunds-and-returns
 updated: 2026-12-16
 ---

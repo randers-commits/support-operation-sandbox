@@ -1,7 +1,7 @@
 ---
 principle: 2
 slug: never-ask-twice
-owner: maeveb
+owner: maeve
 evidence:
   conversation: "48122"
   quote: "I can see order 1042-88 from your first message, so no need to send it again."

@@ -1,6 +1,6 @@
 ---
 title: Refund exceptions, permissions, and escalation
-owner: maeveb
+owner: maeve
 work: refunds-and-returns
 updated: 2026-12-14
 ---
